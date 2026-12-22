@@ -1,7 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Juan Suazo. Data platforms and AI agents. Buenos Aires, Argentina.">
-</picture>
+<img src="assets/header.svg" width="100%" alt="Juan Suazo. Data platforms and AI agents. Buenos Aires, Argentina.">
+
+<br>
+
+## About me
 
 Software engineer in Buenos Aires, working on data platforms and AI tooling for US teams.
 
