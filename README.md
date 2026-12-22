@@ -1,4 +1,7 @@
-# Juan Suazo
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Juan Suazo. Data platforms and AI agents. Buenos Aires, Argentina.">
+</picture>
 
 Software engineer in Buenos Aires, working on data platforms and AI tooling for US teams.
 
@@ -13,8 +16,6 @@ I'm looking for Solutions Architect and Presales roles.
 **[EzBox](https://github.com/JUANITOsvg/EzBox)**: an Android app for tracking warehouse stock by scanning barcodes. It works offline and syncs with a server when the network comes back. Kotlin, university project, docs in Spanish.
 
 **[postgres-metabase-debugging-lab](https://github.com/JUANITOsvg/postgres-metabase-debugging-lab)**: a set of broken SQL queries and Metabase questions, written up as support tickets to diagnose and fix. My solutions are on the `solutions` branch.
-
-**[personal-portfolio](https://github.com/JUANITOsvg/personal-portfolio)**: the source for my site. Plain HTML, CSS and JavaScript, with a small Node build script.
 
 ## Contact
 
