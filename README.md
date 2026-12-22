@@ -7,7 +7,7 @@ Software engineer in Buenos Aires, working on data platforms and AI tooling for 
 
 I started as a data engineer, looking after 200+ Spark, Presto and Hive pipelines at terabyte scale. These days I build internal tools, MCP servers and LLM agents, from the first requirements meeting through to production. I'm also finishing a Computer Science Engineering degree at UADE.
 
-I'm looking for Solutions Architect and Presales roles.
+I'm looking for a role I can grow in, ideally one that mixes engineering with talking to the people who use what gets built. Success engineering, solutions architecture and presales all fit, and I'm open to others.
 
 ## Repositories
 
