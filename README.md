@@ -1,4 +1,7 @@
-<img src="assets/header.svg" width="100%" alt="Juan Suazo. Data platforms and AI agents. Buenos Aires, Argentina.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/chip-dark.svg">
+  <img src="assets/chip-light.svg" width="100%" alt="Juan Suazo. Data platforms and AI agents. Buenos Aires, Argentina.">
+</picture>
 
 <br>
 
