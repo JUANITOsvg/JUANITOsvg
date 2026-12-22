@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Juan Suazo. Data platforms and AI agents. Buenos Aires, Argentina.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/spade-dark.svg">
+  <img src="assets/spade-light.svg" width="100%" alt="Juan Suazo. Data platforms and AI agents. Buenos Aires, Argentina.">
 </picture>
 
 <br>
